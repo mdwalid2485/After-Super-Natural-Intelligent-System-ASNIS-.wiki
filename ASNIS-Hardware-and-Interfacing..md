@@ -1,0 +1,1 @@
+ASNIS Need advanced Hardware System and GPU.
